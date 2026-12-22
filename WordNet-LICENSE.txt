@@ -1,0 +1,29 @@
+ This software and database is being provided to you, the LICENSEE, by  
+ Princeton University under the following license.  By obtaining, using  
+ and/or copying this software and database, you agree that you have  
+ read, understood, and will comply with these terms and conditions.:  
+   
+ Permission to use, copy, modify and distribute this software and  
+ database and its documentation for any purpose and without fee or  
+ royalty is hereby granted, provided that you agree to comply with  
+ the following copyright notice and statements, including the disclaimer,  
+0 and that the same appear on ALL copies of the software, database and  
+1 documentation, including modifications that you make for internal  
+2 use or for distribution.  
+3   
+4 WordNet 3.1 Copyright 2011 by Princeton University.  All rights reserved.  
+5   
+6 THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+7 UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+8 IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+9 UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+0 ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+1 OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+2 INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+3 OTHER RIGHTS.  
+4   
+5 The name of Princeton University or Princeton may not be used in  
+6 advertising or publicity pertaining to distribution of the software  
+7 and/or database.  Title to copyright in this software, database and  
+8 any associated documentation shall at all times remain with  
+9 Princeton University and LICENSEE agrees to preserve same.  
